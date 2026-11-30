@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="وب‌سایت آموزشی تعاملی درباره تاریخچه، پیدایش، مخترعان، قدرت و اجزای سخت‌افزار کامپیوتر">
+<title>پروژهِ امیرحسین خسروی | دنیای کامپیوتر</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+:root{--bg:#080d1b;--panel:#111a2d;--panel2:#16223a;--ink:#edf3ff;--muted:#a9b7d1;--cyan:#57e4ff;--violet:#9b8cff;--line:#263653;--gold:#ffd477}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#1a2750 0,transparent 36%),radial-gradient(ellipse at 90% 30%,#142b42 0,transparent 30%),var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.top{position:sticky;top:0;z-index:20;background:#080d1beF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}.topin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:-1px;font-size:1.1rem}.brand b{color:var(--cyan)}.top small{color:var(--muted)}.hero{padding:76px 0 52px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:32px}.eyebrow{color:var(--cyan);font-weight:700;font-size:.9rem}.hero h1{font-size:clamp(2.3rem,5vw,4.5rem);line-height:1.25;margin:12px 0 18px;letter-spacing:-2px}.hero h1 span{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{padding:10px 19px;border-radius:14px;background:linear-gradient(110deg,#3ccce9,#8978ff);color:#06101d;font-weight:800;display:inline-block}.btn.ghost{background:#ffffff0b;color:var(--ink);border:1px solid var(--line)}.hero-art{min-height:290px;border:1px solid #ffffff18;border-radius:30px;background:linear-gradient(145deg,#1c3154,#11182c);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 25px 80px #0005}.chip{width:180px;height:180px;border:2px solid #57e4ff88;border-radius:32px;display:grid;place-items:center;transform:rotate(-8deg);box-shadow:0 0 70px #57e4ff33,inset 0 0 40px #57e4ff18;font-size:5rem;color:var(--cyan)}.hero-art:before,.hero-art:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #9b8cff55;border-radius:50%;right:-80px;top:-90px}.hero-art:after{width:300px;height:300px;right:auto;left:-120px;top:auto;bottom:-190px}
+.section{padding:58px 0}.sectionhead{margin-bottom:26px}.kicker{color:var(--cyan);font-size:.82rem;font-weight:800}.section h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.4;margin:5px 0}.lead{color:var(--muted);max-width:760px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,#15223a,#0f1729);border:1px solid var(--line);border-radius:20px;overflow:hidden}.card .body{padding:17px}.card h3{margin:0 0 7px;font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.92rem}.photo{height:180px;background:#1a2944;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}.card:hover .photo img{transform:scale(1.045)}.tag{display:inline-block;color:var(--cyan);font-size:.78rem;background:#57e4ff13;padding:2px 10px;border-radius:20px;margin-bottom:8px}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.year{color:var(--gold);font-weight:800}.note{border:1px solid #ffd47744;background:#ffd4770c;padding:16px 18px;border-radius:16px;color:#f2dfb5;margin-top:18px;font-size:.9rem}
+.person{display:grid;grid-template-columns:180px 1fr;gap:20px;align-items:center;padding:18px}.person img{width:180px;height:180px;object-fit:cover;border-radius:18px;background:#1b2941}.person h3{margin:0}.person p{color:var(--muted);margin:6px 0}.specs{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.spec{background:#121d32;border:1px solid var(--line);border-radius:16px;padding:16px}.spec b{color:var(--cyan)}.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.part{background:#111b30;border:1px solid var(--line);border-radius:18px;padding:16px}.part img{width:100%;height:145px;object-fit:contain;background:#0a1120;border-radius:12px;margin-bottom:10px}.part h3{margin:0 0 5px}.part p{margin:0;color:var(--muted);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:30px 0 120px;color:var(--muted);text-align:center;font-size:.88rem}
+.dock{position:fixed;z-index:30;bottom:12px;left:50%;transform:translateX(-50%);width:min(880px,94%);padding:10px 12px 13px;background:#101a2deF;border:1px solid #ffffff22;backdrop-filter:blur(18px);border-radius:28px 28px 42px 42px;box-shadow:0 12px 50px #0008;display:flex;justify-content:space-around;gap:5px}.dock a{min-width:0;flex:1;text-align:center;color:var(--muted);font-size:.72rem;line-height:1.35;padding:6px 3px;border-radius:15px;transition:.2s}.dock a .ico{display:block;font-size:1.35rem;margin-bottom:3px}.dock a:hover,.dock a.active{background:#57e4ff18;color:var(--cyan)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:45px}.hero-art{min-height:210px}.grid,.timeline,.parts{grid-template-columns:1fr 1fr}.person{grid-template-columns:110px 1fr}.person img{width:110px;height:130px}.specs{grid-template-columns:1fr}.dock a{font-size:.61rem}.dock a .ico{font-size:1.1rem}}
+@media(max-width:470px){.grid,.timeline,.parts{grid-template-columns:1fr}.top small{display:none}.dock{width:98%;bottom:5px}.dock a{font-size:.55rem}}
+</style>
+</head>
+<body>
+<script>
+// If a remote image is unavailable, show a dependable computer-electronics fallback.
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('img').forEach(function (img) {
+    img.addEventListener('error', function () {
+      if (img.dataset.fallbackUsed) return;
+      img.dataset.fallbackUsed = '1';
+      img.src = 'https://commons.wikimedia.org/wiki/Special:FilePath/Electronic%20circuit.jpg';
+      img.style.objectFit = 'cover';
+    });
+  });
+});
+</script>
+<header class="top"><div class="wrap topin"><a class="brand" href="#home">پروژهِ <b>امیرحسین خسروی</b></a><small>یک سفر کوتاه از گذشته تا آیندهٔ فناوری</small></div></header>
+<main id="home" class="wrap">
+<section class="hero">
+<div><div class="eyebrow">راهنمای تعاملی فناوری</div><h1>از یک ابزار ساده<br>تا <span>مغز دیجیتال</span></h1><p>کامپیوترها در چند قرن، از ماشین‌های مکانیکی به دستگاه‌هایی تبدیل شده‌اند که می‌توانند محاسبات عظیم انجام دهند. در این وب‌سایت با تاریخچه، ایده‌پردازان، قدرت پردازش و قطعات اصلی آن‌ها آشنا می‌شوی.</p><div class="actions"><a class="btn" href="#history">شروع کاوش ←</a><a class="btn ghost" href="#hardware">دیدن قطعات سخت‌افزار</a></div></div>
+<div class="hero-art" aria-label="تصویر گرافیکی تراشه کامپیوتر"><div class="chip">▦</div></div>
+</section>
+<section id="history" class="section"><div class="sectionhead"><div class="kicker">۰۱ / تاریخچه</div><h2>از اولین ابزارهای محاسبه تا رایانه‌های امروز</h2><p class="lead">پیشرفت کامپیوتر یک مسیر چندمرحله‌ای بوده است؛ هر اختراع، راه را برای نسل بعدی باز کرده است.</p></div>
+<div class="timeline">
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Abacus%206.png" alt="چرتکه و ابزار محاسبه"></div><div class="body"><span class="year">دوران باستان</span><h3>چرتکه</h3><p>ابزاری برای انجام محاسبات با مهره‌ها؛ یکی از قدیمی‌ترین ابزارهای شناخته‌شدهٔ حساب‌وکتاب، اما کامپیوتر الکترونیکی نبود.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pascaline%20calculator.jpg" alt="ماشین حساب پاسکال"></div><div class="body"><span class="year">۱۶۴۲</span><h3>پاسکالین</h3><p>بلز پاسکال ماشین مکانیکی‌ای ساخت که می‌توانست جمع و تفریق را انجام دهد.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/AnalyticalMachine%20Babbage%20London.jpg" alt="طرح موتور تحلیلی"></div><div class="body"><span class="year">قرن نوزدهم</span><h3>موتور تحلیلی</h3><p>طرح چارلز ببیج برای ماشینی برنامه‌پذیر با بخش‌هایی شبیه حافظه و پردازنده؛ طرحی پیشرو که کامل ساخته نشد.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/ENIAC%20Penn1.jpg" alt="کامپیوتر ENIAC"></div><div class="body"><span class="year">۱۹۴۵–۱۹۴۶</span><h3>ENIAC</h3><p>یکی از نخستین رایانه‌های الکترونیکی همه‌منظورهٔ بزرگ؛ از لامپ‌های خلأ استفاده می‌کرد و فضای زیادی می‌گرفت.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20II%20at%20Mus%C3%A9e%20Bolo.jpg" alt="کامپیوتر شخصی قدیمی"></div><div class="body"><span class="year">دههٔ ۱۹۷۰</span><h3>رایانهٔ شخصی</h3><p>مدل‌هایی مانند Apple II کامپیوتر را به خانه‌ها، مدارس و کسب‌وکارهای کوچک نزدیک‌تر کردند.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/HomebuiltPC.jpg" alt="سرورهای مدرن"></div><div class="body"><span class="year">امروز</span><h3>رایانه‌های مدرن</h3><p>از لپ‌تاپ و گوشی تا ابررایانه‌ها؛ پردازش موازی، اینترنت و هوش مصنوعی کاربردهای رایانه را گسترش داده‌اند.</p></div></article>
+</div><div class="note">نکته: «اولین کامپیوتر» تعریف واحدی ندارد؛ چرتکه ابزار محاسبه بود، موتور تحلیلی یک طرح برنامه‌پذیر بود و ENIAC از نخستین رایانه‌های الکترونیکی همه‌منظوره به‌شمار می‌رود.</div></section>
+<section id="origin" class="section"><div class="sectionhead"><div class="kicker">۰۲ / چگونگی پیدایش</div><h2>کامپیوتر چگونه به وجود آمد؟</h2><p class="lead">نیاز انسان به محاسبهٔ سریع‌تر و دقیق‌تر، ایدهٔ ساخت ابزارهای محاسباتی را شکل داد. با گذشت زمان، برق و قطعات الکترونیکی این ابزارها را به رایانه‌های امروزی تبدیل کردند.</p></div>
+<div class="specs"><div class="spec"><b>۱. نیاز</b><p>محاسبات تجاری، علمی و مهندسی پیچیده‌تر شدند و روش‌های دستی کافی نبودند.</p></div><div class="spec"><b>۲. ماشین مکانیکی</b><p>چرخ‌دنده‌ها و اهرم‌ها برای خودکارکردن محاسبات به کار رفتند.</p></div><div class="spec"><b>۳. برنامه‌پذیری</b><p>ایدهٔ دستورهای قابل‌تغییر مطرح شد؛ ماشین بتواند کارهای مختلف انجام دهد.</p></div><div class="spec"><b>۴. الکترونیک و ترانزیستور</b><p>لامپ خلأ، سپس ترانزیستور و مدارهای مجتمع، سرعت و اندازه و مصرف انرژی را متحول کردند.</p></div></div>
+</section>
+<section id="idea" class="section"><div class="sectionhead"><div class="kicker">۰۳ / صاحب ایده</div><h2>چه کسی کامپیوتر را اختراع کرد؟</h2><p class="lead">کامپیوتر یک مخترعِ تنها ندارد؛ افراد زیادی در شکل‌گیری آن نقش داشته‌اند.</p></div>
+<div class="card person"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Babbage%20-%201860.jpg" alt="پرتره چارلز ببیج"><div><span class="tag">پدر علم رایانه</span><h3>چارلز ببیج (Charles Babbage)</h3><p>ریاضی‌دان انگلیسی که موتور تفاضلی و موتور تحلیلی را طراحی کرد. به‌دلیل ایده‌های پیشگامانه‌اش معمولاً «پدر کامپیوتر» نامیده می‌شود.</p></div></div>
+<div class="card person" style="margin-top:15px"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ada%20lovelace.jpg" alt="پرتره آدا لاولیس"><div><span class="tag">پیشگام برنامه‌نویسی</span><h3>آدا لاولیس (Ada Lovelace)</h3><p>یادداشت‌هایی دربارهٔ موتور تحلیلی نوشت و الگوریتمی برای آن ارائه کرد؛ به همین دلیل از او به‌عنوان یکی از نخستین برنامه‌نویسان یاد می‌شود.</p></div></div>
+</section>
+<section id="power" class="section"><div class="sectionhead"><div class="kicker">۰۴ / قدرت پردازش</div><h2>از رایانه‌های ساده تا قدرتمندترین‌ها</h2><p class="lead">قدرت کامپیوتر فقط با یک عدد سنجیده نمی‌شود؛ نوع پردازنده، حافظه، کارت گرافیک و کاربرد دستگاه اهمیت دارند.</p></div>
+<div class="timeline">
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/ENIAC%20Penn1.jpg" alt="رایانه قدیمی ENIAC"></div><div class="body"><span class="year">نسل نخست</span><h3>رایانه‌های لامپی</h3><p>بزرگ، پرمصرف و بسیار محدود در مقایسه با دستگاه‌های امروزی.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20II%20at%20Mus%C3%A9e%20Bolo.jpg" alt="رایانه شخصی قدیمی"></div><div class="body"><span class="year">رایانه‌های شخصی</span><h3>کامپیوترهای خانگی</h3><p>برای آموزش، نوشتن، محاسبات و بازی‌های ساده مناسب شدند.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Custom%20Computer%20%2825062202444%29.jpg" alt="کامپیوتر رومیزی گیمینگ"></div><div class="body"><span class="year">امروزی</span><h3>سیستم‌های قدرتمند</h3><p>کامپیوترهای گیمینگ و کاری با CPU و GPU پیشرفته برای بازی، طراحی و تولید محتوا.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cray%201%20IMG%209126.jpg" alt="رک سرور"></div><div class="body"><span class="year">سطح سازمانی</span><h3>خوشه‌های پردازشی</h3><p>تعداد زیادی پردازنده و شتاب‌دهنده با هم برای پژوهش و خدمات بزرگ کار می‌کنند.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20II%20motherboard%20%2853171103722%29.jpg" alt="مدار الکترونیکی"></div><div class="body"><span class="year">ابررایانه</span><h3>قلهٔ توان محاسباتی</h3><p>برای شبیه‌سازی آب‌وهوا، پژوهش علمی و محاسبات عظیم استفاده می‌شود.</p></div></article>
+<article class="card"><div class="photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Computer%20laboratory.jpg" alt="هوش مصنوعی و پردازش داده"></div><div class="body"><span class="year">شتاب‌دهنده‌های هوش مصنوعی</span><h3>پردازش تخصصی</h3><p>GPUها و شتاب‌دهنده‌های ویژه می‌توانند برخی محاسبات هوش مصنوعی را بسیار سریع انجام دهند.</p></div></article>
+</div><div class="note">این بخش رتبه‌بندی دقیق و همیشگی نیست؛ مقایسهٔ نسل‌ها و دسته‌هاست. برای تعیین قوی‌ترین دستگاه باید معیار، تاریخ و نوع کار مشخص باشد.</div></section>
+<section id="hardware" class="section"><div class="sectionhead"><div class="kicker">۰۵ / سخت‌افزار</div><h2>اجزای اصلی سخت‌افزار کامپیوتر</h2><p class="lead">سخت‌افزار یعنی قطعات فیزیکی‌ای که می‌توان آن‌ها را دید یا لمس کرد. هر قطعه وظیفهٔ مشخصی دارد.</p></div>
+<div class="parts">
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/I7%203770k%20and%208800%20GTX.jpg" alt="پردازنده CPU"><h3>پردازنده (CPU)</h3><p>دستورها را اجرا می‌کند و محاسبات و کنترل بسیاری از کارها را بر عهده دارد.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/DDR4%20SDRAM%20IMGP6304%20smial%20wp.jpg" alt="حافظه رم"><h3>حافظهٔ رم (RAM)</h3><p>اطلاعات موقت برنامه‌های در حال اجرا را نگه می‌دارد؛ با خاموش‌شدن دستگاه پاک می‌شود.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/8800GT%20aros%20tails.png" alt="کارت گرافیک"><h3>کارت گرافیک (GPU)</h3><p>پردازش تصویر و گرافیک را انجام می‌دهد و در کارهای موازی نیز کاربرد دارد.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Apple%20II%20motherboard%20%2853171103722%29.jpg" alt="مادربرد"><h3>مادربرد (Motherboard)</h3><p>قطعات اصلی را به هم متصل می‌کند تا بتوانند با یکدیگر ارتباط داشته باشند.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/3.5%20inch%20hard%20disk%20drive%2C%20side%20view.jpg" alt="هارد دیسک"><h3>حافظهٔ ذخیره‌سازی</h3><p>SSD یا HDD فایل‌ها و سیستم‌عامل را حتی پس از خاموشی نگه می‌دارند.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/HomebuiltPC.jpg" alt="منبع تغذیه"><h3>منبع تغذیه (PSU)</h3><p>برق ورودی را به ولتاژهای مناسب قطعات تبدیل و تأمین می‌کند.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cooler2.jpg" alt="خنک کننده پردازنده"><h3>سیستم خنک‌کننده</h3><p>گرمای قطعات را دفع می‌کند تا دما در محدودهٔ مناسب بماند.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/HomebuiltPC.jpg" alt="کیس کامپیوتر"><h3>کیس (Case)</h3><p>از قطعات محافظت می‌کند و فضای نصب و جریان هوا را فراهم می‌سازد.</p></article>
+<article class="part"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/HP%20laptop%20keyboard.jpg" alt="صفحه کلید"><h3>وسایل ورودی و خروجی</h3><p>کیبورد و ماوس داده وارد می‌کنند؛ نمایشگر و بلندگو نتیجه را به کاربر نشان می‌دهند.</p></article>
+</div></section>
+</main>
+<footer><div class="wrap">ساخته‌شده برای آشنایی با دنیای کامپیوتر · عکس‌های واقعی از Wikimedia Commons بارگذاری می‌شوند و برای نمایش به اینترنت نیاز دارند.</div></footer>
+<nav class="dock" aria-label="منوی بخش‌ها">
+<a href="#history"><span class="ico">⌛</span>تاریخچه</a><a href="#origin"><span class="ico">💡</span>پیدایش</a><a href="#idea"><span class="ico">👤</span>ایده‌پردازان</a><a href="#power"><span class="ico">⚡</span>قدرت</a><a href="#hardware"><span class="ico">🧩</span>سخت‌افزار</a>
+</nav>
+
+
+<script>
+document.querySelectorAll('img').forEach(img => {
+  img.addEventListener('error', () => {
+    const holder = img.closest('.photo, .part, .person');
+    img.style.display = 'none';
+    if (holder && !holder.querySelector('.img-fallback')) {
+      const box = document.createElement('div');
+      box.className = 'img-fallback';
+      box.textContent = 'برای دیدن عکس واقعی، اتصال اینترنت را بررسی کن';
+      box.style.cssText = 'min-height:150px;display:grid;place-items:center;text-align:center;padding:18px;color:#c5d2e8;background:#182943;font-weight:700;border-radius:12px';
+      holder.insertBefore(box, holder.firstChild);
+    }
+  }, {once:true});
+});
+</script>
+
+</body></html>
